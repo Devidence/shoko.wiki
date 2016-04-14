@@ -2,7 +2,7 @@
 
 * Workflows
 
-![Mentor Workflow](https://www.dropbox.com/sh/y6s9sji9gunofz0/AADUrDe2Zg2uAeWw6Y-eEHHJa?dl=0/shoko-mentor-workflow.png)
+![Mentor Workflow](https://www.dropbox.com/s/5tkzigetjesszad/shoko-mentor-workflow.png?dl=0)
 
 * Bookmarks
 * Skills
