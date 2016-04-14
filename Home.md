@@ -1,4 +1,5 @@
 #Shoko
 
-* [Design Concepts](/Design-Concepts)
+* [Design Concepts](wiki/Design-Concepts)
 * Contribution Guide
+
